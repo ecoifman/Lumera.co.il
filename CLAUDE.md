@@ -83,6 +83,14 @@ Node 22.12+ is required (Astro 7).
 - The home page ranks #1 for "בית חכם ללא חציבות" and "לומרה בית חכם". Keep its URL (`/`), its
   title ("בית חכם אלחוטי בלי חציבות | מתגים, תאורה ושמע – לומרה") and that topic.
 - One H1 per page, matching the brief. Each solution page targets one cluster (see the strategy doc).
+- Keyword research (Ubersuggest, Israel/Hebrew, Nov 2026): "בית חכם" 1,600/mo (SD 12), "מתג חכם" 880,
+  "מערכת בית חכם" 170, "בית חכם מחיר" 170, "תאורה חכמה" 170, "התקנת בית חכם" 70, "מערכת בית חכם
+  מומלצת" 70, "מה זה בית חכם" 70. Professional-side terms ("בית חכם לקבלנים") have no volume.
+  Page targets: `/voice/` → שליטה קולית/בינה מלאכותית; `/pricing/` → בית חכם מחיר; `/compare/` →
+  מערכת בית חכם מומלצת; `/guide/what-is-smart-home/` → מה זה בית חכם. `GUIDES` in `site.ts` lists them.
+- Positioning confirmed by Eyal (Nov 2026): screens in every room, connected to AI, free Hebrew
+  voice control of lighting, A/C, music and scenes — "פשוט מדברים למתג". Alexa/Google stay as
+  secondary. The AI model is not named on the site.
 - Israeli trade terms matter: "פס צבירה מגנטי" (not only "פסים מגנטיים"), "מפסק" next to "מתג".
 - FAQ text on the page and in FAQPage JSON-LD must be identical (Faq component + faqSchema).
 
@@ -94,6 +102,8 @@ Node 22.12+ is required (Astro 7).
   - control protocol (old site says RF; Dropbox has Zigbee material)
   - switch power / neutral-wire requirements ("מתג ללא קו אפס")
   - Shabbat mode support
+  - voice/AI: confirm that speech understanding needs internet while local control does not
+    (stated on `/voice/`), and that the screen listens only when addressed (no continuous recording)
   - public e-mail (info@lumera.co.il is not Lumera's domain), Instagram URL
   - service area (whole country or north), street address for Google Business Profile
   - permission to name the Gasham pilot; real installation photos

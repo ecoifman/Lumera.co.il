@@ -1,5 +1,5 @@
 ---
-import { SITE, SOLUTIONS, PROFESSIONALS, LEGAL_NAV, whatsappLink } from '../data/site';
+import { SITE, SOLUTIONS, PROFESSIONALS, GUIDES, LEGAL_NAV, whatsappLink } from '../data/site';
 import Icon from './Icon.astro';
 import Logo from './Logo.astro';
 
@@ -51,6 +51,7 @@ const year = new Date().getFullYear();
     <nav class="footer-nav" aria-labelledby="footer-info">
       <h2 id="footer-info" class="footer-nav__title">לומרה</h2>
       <ul>
+        {GUIDES.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
         <li><a href="/about/">אודות</a></li>
         <li><a href="/contact/">צור קשר</a></li>
         <li><a href={SITE.appUrl} rel="noopener">האפליקציה שלנו</a></li>
