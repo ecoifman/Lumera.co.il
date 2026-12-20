@@ -67,6 +67,7 @@ export const GUIDES: NavItem[] = [
   { label: 'כמה עולה בית חכם', href: '/pricing/' },
   { label: 'איך בוחרים מערכת בית חכם', href: '/compare/' },
   { label: 'מה זה בית חכם', href: '/guide/what-is-smart-home/' },
+  { label: 'התקנת בית חכם', href: '/guide/smart-home-installation/' },
 ];
 
 export const MAIN_NAV: NavItem[] = [
