@@ -48,7 +48,8 @@ The two differentiators the site leads with (confirmed):
 - Solution areas, one page each: smart switches and touch screens; magnetic and smart lighting
   ("פס צבירה מגנטי"); hidden audio and multiroom; security and entry control; climate, shading and
   energy; no-chasing infrastructure.
-- Control from the wall, the app and by voice (Alexa, Google Assistant). Local control does not
+- Control from the wall, the app and by voice: the system is connected to AI and understands free
+  Hebrew speech ("פשוט מדברים למתג"); Alexa and Google Assistant are also supported. Local control does not
   depend on Wi-Fi; remote control from outside the home needs internet.
 - Static Astro site on uPress. Keep every URL (trailing slashes), one H1 per page, and the FAQ
   text identical to its FAQPage data.

@@ -8,6 +8,8 @@ export const SITE = {
   legalNameEn: 'Lumera Smart Ltd',
   tagline: 'בית חכם אלחוטי, בלי חציבות',
   url: 'https://lumera-hs.co.il',
+  // GA4 web stream "www.lumera-hs.co.il" (property 558442317), read via OpenSEO measurement health.
+  ga4Id: 'G-DWJ9HS7X77',
   locale: 'he_IL',
   phoneDisplay: '054-236-3473',
   phoneHref: 'tel:+972542363473',
@@ -60,8 +62,17 @@ export const PROFESSIONALS: NavItem[] = [
   { label: 'חשמלאים ומתקינים', href: '/professionals/electricians/' },
 ];
 
+export const GUIDES: NavItem[] = [
+  { label: 'פשוט מדברים למתג', href: '/voice/' },
+  { label: 'כמה עולה בית חכם', href: '/pricing/' },
+  { label: 'איך בוחרים מערכת בית חכם', href: '/compare/' },
+  { label: 'מה זה בית חכם', href: '/guide/what-is-smart-home/' },
+  { label: 'התקנת בית חכם', href: '/guide/smart-home-installation/' },
+];
+
 export const MAIN_NAV: NavItem[] = [
   { label: 'פתרונות', href: '/#solutions' },
+  { label: 'מדברים למתג', href: '/voice/' },
   { label: 'לאנשי מקצוע', href: '/professionals/' },
   { label: 'אודות', href: '/about/' },
   { label: 'צור קשר', href: '/contact/' },
