@@ -8,6 +8,8 @@ export const SITE = {
   legalNameEn: 'Lumera Smart Ltd',
   tagline: 'בית חכם אלחוטי, בלי חציבות',
   url: 'https://lumera-hs.co.il',
+  // GA4 web stream "www.lumera-hs.co.il" (property 558442317), read via OpenSEO measurement health.
+  ga4Id: 'G-DWJ9HS7X77',
   locale: 'he_IL',
   phoneDisplay: '054-236-3473',
   phoneHref: 'tel:+972542363473',
